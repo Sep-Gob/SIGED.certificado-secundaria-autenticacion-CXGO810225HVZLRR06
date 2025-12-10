@@ -1,0 +1,2 @@
+# SIGED.certificado-secundaria-autenticacion-CXGO810225HVZLRR06
+CXGO810225HVZLRR06
